@@ -25,6 +25,3 @@ see the available command-line options.
 
 Only query domains that you own or are authorized to assess. This tool uses
 public passive data sources; results may be incomplete or out of date.
-# subfinder-rs
-# subfinder-rs
-# subfinder-rs
